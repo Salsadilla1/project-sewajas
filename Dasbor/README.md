@@ -57,7 +57,41 @@ Website analitik modern full-stack (*React + Vite + Tailwind CSS + FastAPI*) den
 
 ---
 
-## 4. Cara Menjalankan Aplikasi
+## 4. Panduan Screenshot untuk Bab VI
+
+Hubungan tiap menu dengan bab laporan sudah dicantumkan pada bagian 2. Bagian ini khusus untuk mengambil gambar yang dipakai di Bab VI.
+
+Gunakan **Windows Key + Shift + S** untuk mengambil tangkapan layar.
+
+### VI.1 Desain Implementasi
+
+* **Gambar VI.1 — Tampilan Visualisasi Grafik Regresi**
+  * Buka menu **Grafik**.
+  * Tampilkan M1 dengan area Training/Validasi/Testing dan brush di bawah grafik.
+  * Gulir ke M3, klik tombol **Pendidikan**, **Profesional**, **Perayaan**, **Keluarga**, atau **Kreatif** untuk berganti grafik besar.
+  * Keterangan: "Gambar VI.1 Tampilan Visualisasi Hasil Regresi pada Aplikasi".
+* **Gambar VI.2 — Tampilan Prediksi Satu Hari ke Depan**
+  * Buka menu **Prediksi**.
+  * Tampilkan tanggal 01/10/2026 dan angka total 5 transaksi beserta rincian per event.
+  * Keterangan: "Gambar VI.2 Antarmuka Prediksi Jumlah Penyewaan".
+* **Gambar VI.3 — Eksplorasi Data Interaktif**
+  * Buka menu **Eksplorasi**, klik tombol event misalnya **Pendidikan**.
+  * Tampilkan semua grafik yang ikut berubah dan klik batang "Total Transaksi per Event".
+  * Keterangan: "Gambar VI.3 Grafik Eksplorasi Data yang Dapat Diklik".
+
+### VI.2 Kesimpulan
+
+1. Model regresi memberi gambaran arah tren harian dan prediksi awal untuk satu hari ke depan.
+2. M1 lebih baik daripada rata-rata training dan hari sama minggu lalu pada RMSE validasi/testing.
+3. Hasil tetap dibaca hati-hati karena R² testing negatif dan data hanya 6 bulan; prediksi event Perayaan tidak andal.
+
+### Lampiran
+
+Sertakan tangkapan layar menu **Eksplorasi**, **Model Regresi**, dan **Evaluasi**, serta struktur kode pada `backend/app/services/regresi_service.py` dan `frontend/src/pages/VisualisasiGrafik.jsx`.
+
+---
+
+## 5. Cara Menjalankan Aplikasi
 
 ### Cara 1: Launcher satu-klik (Windows)
 Klik ganda **`start_app.bat`** (atau jalankan `.\\start_app.ps1` di PowerShell).
@@ -87,7 +121,7 @@ npm run build
 
 ---
 
-## 5. Endpoint API Utama
+## 6. Endpoint API Utama
 
 | Endpoint | Keterangan |
 |---|---|
