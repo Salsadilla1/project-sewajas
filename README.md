@@ -39,6 +39,8 @@ Event dikelompokkan menjadi 4 kategori:
 | `Grafik/*.png` | Grafik transaksi per event, proporsi, regresi, residual, aktual vs prediksi, dan slope |
 | `Diagram Batang/diagram_batang.py` | Diagram batang per bulan dan total per event |
 | `Diagram Batang/*.png` | Hasil diagram batang |
+| `Dasbor/` | Aplikasi web React + FastAPI untuk menampilkan hasil analisis secara interaktif |
+| `Dasbor/dataset/` | Data mentah, data bersih, EDA, dan hasil regresi harian (M1/B1/B2) |
 | `PropPD_2401020164.pdf` | Proposal project |
 
 ## Cara Menjalankan
@@ -69,6 +71,22 @@ Event dikelompokkan menjadi 4 kategori:
 
 Script bisa dijalankan dari folder mana saja karena path input/output mengikuti lokasi script.
 
+## Dashboard (React + FastAPI)
+
+Folder `Dasbor/` berisi aplikasi web untuk menampilkan hasil analisis secara interaktif. Regresi di aplikasi ini memakai data **harian** (183 hari, April–September 2026) dengan model M1 (hari ke), B1 (rata-rata training), dan B2 (hari sama minggu lalu), sesuai Bab V–VI laporan.
+
+Cara menjalankan di Windows:
+
+```powershell
+cd Dasbor
+.\start_app.bat
+```
+
+- Frontend: http://localhost:5173
+- Dokumentasi API: http://localhost:8000/docs
+
+Sumber data aplikasi ada di `Dasbor/dataset/` (data mentah, data bersih, EDA, dan hasil regresi).
+
 ## Hasil Regresi
 
 | Event | Kemiringan (transaksi/bulan) | R² | p-value | Prediksi Okt 2026 |
@@ -82,9 +100,10 @@ Semua event menunjukkan arah **naik**. Setelah koreksi Holm, tidak ada event yan
 
 ## Catatan
 
-- `DATA_MENTAH.xlsx` (data mentah) dan `DATA_BERSIH.xlsx` (hasil preprocessing) tidak disertakan.
-- `SiapMining_2401020164.py` membutuhkan `DATA_BERSIH.xlsx` di folder yang sama.
-- Data final yang dipakai untuk regresi sudah tersedia di `DATA_SIAP_MINING_4kelompok.xlsx`, jadi hasil dan grafik tetap bisa dijalankan tanpa data mentah.
+- Data mentah dan data bersih tersedia di `Dasbor/dataset/DATA MENTAH/` dan `Dasbor/dataset/DATA BERSIH/`.
+- Script regresi harian untuk dashboard ada di `Dasbor/dataset/REGRESI/regresi_sewajas.py`.
+- `SiapMining_2401020164.py` membutuhkan `DATA_BERSIH.xlsx`; file tersebut ada di `Dasbor/dataset/DATA BERSIH/`.
+- Data final yang dipakai untuk regresi bulanan sudah tersedia di `DATA_SIAP_MINING_4kelompok.xlsx`, jadi hasil dan grafik tetap bisa dijalankan tanpa data mentah.
 
 ## Tim
 
