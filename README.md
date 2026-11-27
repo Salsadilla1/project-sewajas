@@ -40,7 +40,9 @@ Event dikelompokkan menjadi 4 kategori:
 | `Diagram Batang/diagram_batang.py` | Diagram batang per bulan dan total per event |
 | `Diagram Batang/*.png` | Hasil diagram batang |
 | `Dasbor/` | Aplikasi web React + FastAPI untuk menampilkan hasil analisis secara interaktif |
-| `Dasbor/dataset/` | Data mentah, data bersih, EDA, dan hasil regresi harian (M1/B1/B2) |
+| `Dasbor/dataset/DATA MENTAH/Mentah_2401020164.xlsx` | Data mentah: 822 baris transaksi (713 ID unik) dan 1.566 detail transaksi |
+| `Dasbor/dataset/DATA BERSIH/SiapMining_2401020164.xlsx` | Data bersih: 706 transaksi siap analisis |
+| `Dasbor/dataset/` | EDA dan hasil regresi harian (M1/B1/B2) |
 | `PropPD_2401020164.pdf` | Proposal project |
 
 ## Cara Menjalankan
